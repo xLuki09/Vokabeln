@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0f0e11">
+  <meta name="color-scheme" content="dark">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Vokabeln">
+  <title>Vokabeln Französisch</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <header class="topbar" id="topbar"></header>
+  <main id="view" class="view" tabindex="-1"></main>
+  <nav class="tabbar" id="tabbar" aria-label="Hauptnavigation">
+    <button data-tab="pfad"><span class="ti" data-icon="path"></span>Pfad</button>
+    <button data-tab="ueben"><span class="ti" data-icon="practice"></span>Üben</button>
+    <button data-tab="listen"><span class="ti" data-icon="list"></span>Listen</button>
+    <button data-tab="statistik"><span class="ti" data-icon="chart"></span>Statistik</button>
+  </nav>
+  <section id="exercise" class="exercise" hidden aria-modal="true" role="dialog"></section>
+  <div id="sheet-backdrop" class="sheet-backdrop" hidden></div>
+  <section id="sheet" class="sheet" hidden role="dialog" aria-modal="true"></section>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  <noscript>Diese App braucht JavaScript.</noscript>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

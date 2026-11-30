@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "liste": "Beispiel: Unité 1",
+  "vokabeln": [
+    { "fr": "la maison", "genus": "f", "fr_alternativen": [], "de": ["das Haus"], "satz_fr": "Nous habitons dans une grande maison.", "satz_de": "Wir wohnen in einem großen Haus.", "satz_quelle": "ki", "luecke": "maison", "hinweis": "" },
+    { "fr": "l'avenir", "genus": "m", "fr_alternativen": ["le futur"], "de": ["die Zukunft"], "satz_fr": "Personne ne sait ce que l'avenir nous réserve.", "satz_de": "Niemand weiß, was die Zukunft für uns bereithält.", "satz_quelle": "ki", "luecke": "avenir", "hinweis": "" },
+    { "fr": "le chômage", "genus": "m", "fr_alternativen": [], "de": ["die Arbeitslosigkeit"], "satz_fr": "Le chômage des jeunes reste un grand problème.", "satz_de": "Die Jugendarbeitslosigkeit bleibt ein großes Problem.", "satz_quelle": "ki", "luecke": "chômage", "hinweis": "" },
+    { "fr": "s'engager", "genus": null, "fr_alternativen": [], "de": ["sich engagieren", "sich einsetzen"], "satz_fr": "Elle s'engage pour la protection de l'environnement.", "satz_de": "Sie setzt sich für den Umweltschutz ein.", "satz_quelle": "ki", "luecke": "s'engage", "hinweis": "pour qc" },
+    { "fr": "l'environnement", "genus": "m", "fr_alternativen": [], "de": ["die Umwelt"], "satz_fr": "Il faut protéger l'environnement.", "satz_de": "Man muss die Umwelt schützen.", "satz_quelle": "ki", "luecke": "environnement", "hinweis": "" },
+    { "fr": "le poisson", "genus": "m", "fr_alternativen": [], "de": ["der Fisch"], "satz_fr": "Le vendredi, nous mangeons du poisson.", "satz_de": "Freitags essen wir Fisch.", "satz_quelle": "ki", "luecke": "poisson", "hinweis": "" },
+    { "fr": "le poison", "genus": "m", "fr_alternativen": [], "de": ["das Gift"], "satz_fr": "Ce champignon contient un poison mortel.", "satz_de": "Dieser Pilz enthält ein tödliches Gift.", "satz_quelle": "ki", "luecke": "poison", "hinweis": "" },
+    { "fr": "réussir", "genus": null, "fr_alternativen": [], "de": ["Erfolg haben", "schaffen"], "satz_fr": "Il a réussi son bac avec mention.", "satz_de": "Er hat sein Abitur mit Auszeichnung geschafft.", "satz_quelle": "ki", "luecke": "réussi", "hinweis": "réussir qc" },
+    { "fr": "la voie", "genus": "f", "fr_alternativen": [], "de": ["der Weg", "die Bahn"], "satz_fr": "Elle a trouvé sa voie après le lycée.", "satz_de": "Sie hat nach dem Gymnasium ihren Weg gefunden.", "satz_quelle": "ki", "luecke": "voie", "hinweis": "" },
+    { "fr": "où", "genus": null, "fr_alternativen": [], "de": ["wo", "wohin"], "satz_fr": "Où est-ce que tu vas cet été ?", "satz_de": "Wohin fährst du diesen Sommer?", "satz_quelle": "ki", "luecke": "Où", "hinweis": "" },
+    { "fr": "ou", "genus": null, "fr_alternativen": [], "de": ["oder"], "satz_fr": "Tu préfères le thé ou le café ?", "satz_de": "Magst du lieber Tee oder Kaffee?", "satz_quelle": "ki", "luecke": "ou", "hinweis": "" },
+    { "fr": "le cœur", "genus": "m", "fr_alternativen": [], "de": ["das Herz"], "satz_fr": "Il a le cœur sur la main.", "satz_de": "Er ist sehr großzügig.", "satz_quelle": "ki", "luecke": "cœur", "hinweis": "" },
+    { "fr": "aujourd'hui", "genus": null, "fr_alternativen": [], "de": ["heute"], "satz_fr": "Aujourd'hui, il fait très beau.", "satz_de": "Heute ist das Wetter sehr schön.", "satz_quelle": "ki", "luecke": "Aujourd'hui", "hinweis": "" },
+    { "fr": "la société", "genus": "f", "fr_alternativen": [], "de": ["die Gesellschaft", "das Unternehmen"], "satz_fr": "Les réseaux sociaux changent notre société.", "satz_de": "Die sozialen Netzwerke verändern unsere Gesellschaft.", "satz_quelle": "ki", "luecke": "société", "hinweis": "" },
+    { "fr": "le français", "genus": "m", "fr_alternativen": [], "de": ["das Französische", "Französisch"], "satz_fr": "J'apprends le français depuis six ans.", "satz_de": "Ich lerne seit sechs Jahren Französisch.", "satz_quelle": "ki", "luecke": "français", "hinweis": "Sprache: klein geschrieben" },
+    { "fr": "se souvenir de", "genus": null, "fr_alternativen": [], "de": ["sich erinnern an"], "satz_fr": "Je me souviens de mon premier jour au lycée.", "satz_de": "Ich erinnere mich an meinen ersten Tag am Gymnasium.", "satz_quelle": "ki", "luecke": "souviens", "hinweis": "" }
+  ],
+  "unsicher": ["Seite 24, Zeile 3: Wort unter dem Daumen nicht lesbar (vielleicht „la banlieue“?)"]
+}
